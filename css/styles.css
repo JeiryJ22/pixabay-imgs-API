@@ -1,0 +1,47 @@
+body {
+    background-color: #33565E;
+    /*fonts*/
+    /* <weight>: Use a value from 200 to 800 */
+    /* <uniquifier>: Use a unique and descriptive class name */
+    font-family: "Karla", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.title {
+    font-size: 35px;
+}
+
+.searh-label {
+    font-size: 22px;
+}
+
+.image-fixed {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card {
+    background: #F0F0F0;
+    border: none;
+}
+
+.hc-image {
+    background-color: #221C5C;
+}
+
+.hc-image:hover {
+    background-color: #493ea6;
+}
+
+@media (max-width: 576px) {
+    #termino {
+        width: 100% !important;
+    }
+
+    .btn-buscar {
+        width: 60% !important;
+    }
+}
